@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+experiments/checkpoints/*
+experiments/logs/*
+experiments/results/*
+data/processed/
+.DS_Store

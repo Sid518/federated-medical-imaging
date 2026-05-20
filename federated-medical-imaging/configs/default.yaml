@@ -1,0 +1,16 @@
+seed: 42
+device: cpu
+image_size: 64
+batch_size: 8
+local_epochs: 1
+rounds: 3
+learning_rate: 0.001
+num_classes: 2
+clients:
+  - client_1
+  - client_2
+  - client_3
+  - client_4
+data_root: data/raw
+checkpoint_dir: experiments/checkpoints
+results_dir: experiments/results
